@@ -41,4 +41,4 @@ Game history and statistics are stored on the community server. Server administr
 
 ## Contact
 
-For questions about this privacy policy, reach out through the Root platform.
+For questions about this privacy policy, reach out to ProdamPo4ky through the Root platform.
